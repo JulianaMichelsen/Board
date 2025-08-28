@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="br.com.dio.board.controller.BoardController"
+            prefWidth="600" prefHeight="400">
+    <children>
+        <VBox spacing="10" alignment="CENTER" layoutX="50" layoutY="50">
+            <Label text="Task Board com H2" style="-fx-font-size: 18;" />
+            <Button text="Criar Board" onAction="#onCreateBoard"/>
+            <ListView fx:id="boardList"/>
+        </VBox>
+    </children>
+</AnchorPane>
